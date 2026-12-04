@@ -102,6 +102,13 @@ The frontend is organized into separate directories for better maintainability a
 
 Refer to **[`docs/frontend.md`](docs/frontend.md)** for additional frontend documentation.
 
+Initiliazation:
+1. Start the Live Server:
+
+   ```text
+   Open Live Server
+   ```
+
 ## Documentation
 
 The `docs/` directory contains detailed project documentation.
