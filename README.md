@@ -92,15 +92,12 @@ For detailed endpoint documentation, request formats, and examples, refer to:
 
 ## Frontend
 
-The frontend is organized into separate directories for better maintainability and separation of concerns.
 
 | Directory | Description |
 |---|---|
 | `frontend/index.html` | Contains the HTML structure and page layouts. |
 | `frontend/style.css` | Contains stylesheets responsible for the application's UI and design. |
-| `frontend/script.js` | Contains JavaScript logic and frontend functionality. |
 
-Refer to **[`docs/frontend.md`](docs/frontend.md)** for additional frontend documentation.
 
 Initiliazation:
 1. Start the Live Server:
@@ -117,8 +114,6 @@ The `docs/` directory contains detailed project documentation.
 |---|---|
 | `api.md` | API endpoints, HTTP methods, request formats, and responses. |
 | `decisions.md` | Technical decisions and implementation rationale. |
-| `frontend.md` | Frontend architecture and implementation details. |
-| `structure.md` | Overview of the project structure and organization. |
 
 ## Important Note
 
